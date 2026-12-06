@@ -19,18 +19,15 @@
       ]
     },
     "dev": {
-      "version": "v1.0.0-beta.2",
+      "version": "v1.0.1-dev.3",
       "securityVersion": 1,
       "assets": [
         {
-          "board": "esp32dev",
-          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.0-beta.2/firmware-esp32dev.bin",
-          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.0-beta.2/firmware-esp32dev.bin.sig"
-        },
-        {
-          "board": "esp32s3nano",
-          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.0-beta.2/firmware-esp32s3nano.bin",
-          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.0-beta.2/firmware-esp32s3nano.bin.sig"
+          "board": "esp32s3nano_ble_ota",
+          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-dev.3/firmware-esp32s3nano_ble_ota.bin",
+          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-dev.3/firmware-esp32s3nano_ble_ota.bin.sig",
+          "size": 1787408,
+          "sha256": "ff13a512ad8d0e1c9d6e3def2a5ef9cd18ee4469553f8fba52801d23e702a8fe"
         }
       ]
     }
