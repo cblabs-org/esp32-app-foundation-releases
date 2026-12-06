@@ -3,28 +3,28 @@
   "manifestUrl": "https://raw.githubusercontent.com/cblabs-org/esp32-app-foundation-releases/main/manifest.json",
   "channels": {
     "beta": {
-      "version": "v1.0.1-beta.1",
+      "version": "v1.0.1-beta.2",
       "securityVersion": 1,
       "assets": [
         {
           "board": "esp32s3nano_ble_ota",
-          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.1/firmware-esp32s3nano_ble_ota.bin",
-          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.1/firmware-esp32s3nano_ble_ota.bin.sig",
+          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.2/firmware-esp32s3nano_ble_ota.bin",
+          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.2/firmware-esp32s3nano_ble_ota.bin.sig",
           "size": 1787488,
-          "sha256": "d5e9c2536b2bf39772a3cf09ec0d08cb218d8dee4b06a17fbae58a886c8a24e7"
+          "sha256": "bfab3ccea79e26c4ade74d3a4f19378c6424f6b02108f93ef0f276f5b869c783"
         }
       ]
     },
     "dev": {
-      "version": "v1.0.1-beta.1",
+      "version": "v1.0.1-beta.2",
       "securityVersion": 1,
       "assets": [
         {
           "board": "esp32s3nano_ble_ota",
-          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.1/firmware-esp32s3nano_ble_ota.bin",
-          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.1/firmware-esp32s3nano_ble_ota.bin.sig",
+          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.2/firmware-esp32s3nano_ble_ota.bin",
+          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.2/firmware-esp32s3nano_ble_ota.bin.sig",
           "size": 1787488,
-          "sha256": "d5e9c2536b2bf39772a3cf09ec0d08cb218d8dee4b06a17fbae58a886c8a24e7"
+          "sha256": "bfab3ccea79e26c4ade74d3a4f19378c6424f6b02108f93ef0f276f5b869c783"
         }
       ]
     }
