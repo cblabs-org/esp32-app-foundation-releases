@@ -3,28 +3,28 @@
   "manifestUrl": "https://raw.githubusercontent.com/cblabs-org/esp32-app-foundation-releases/main/manifest.json",
   "channels": {
     "beta": {
-      "version": "v1.0.1-beta.2",
+      "version": "v1.0.1-beta.7",
       "securityVersion": 1,
       "assets": [
         {
           "board": "esp32s3nano_ble_ota",
-          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.2/firmware-esp32s3nano_ble_ota.bin",
-          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.2/firmware-esp32s3nano_ble_ota.bin.sig",
-          "size": 1787488,
-          "sha256": "bfab3ccea79e26c4ade74d3a4f19378c6424f6b02108f93ef0f276f5b869c783"
+          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.7/firmware-esp32s3nano_ble_ota.bin",
+          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.7/firmware-esp32s3nano_ble_ota.bin.sig",
+          "size": 1791552,
+          "sha256": "1b10db196938c158b9ba7794577e6e6e34ba38be04f70a8ce4d3c33153ada52b"
         }
       ]
     },
     "dev": {
-      "version": "v1.0.1-beta.2",
+      "version": "v1.0.1-beta.7",
       "securityVersion": 1,
       "assets": [
         {
           "board": "esp32s3nano_ble_ota",
-          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.2/firmware-esp32s3nano_ble_ota.bin",
-          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.2/firmware-esp32s3nano_ble_ota.bin.sig",
-          "size": 1787488,
-          "sha256": "bfab3ccea79e26c4ade74d3a4f19378c6424f6b02108f93ef0f276f5b869c783"
+          "firmwareUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.7/firmware-esp32s3nano_ble_ota.bin",
+          "signatureUrl": "https://github.com/cblabs-org/esp32-app-foundation-releases/releases/download/v1.0.1-beta.7/firmware-esp32s3nano_ble_ota.bin.sig",
+          "size": 1791552,
+          "sha256": "1b10db196938c158b9ba7794577e6e6e34ba38be04f70a8ce4d3c33153ada52b"
         }
       ]
     }
